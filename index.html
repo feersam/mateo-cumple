@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Invitación Cumpleaños Mateo – Héroes en Pijamas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <style>
+    body {
+      background: linear-gradient(to bottom, #3b4cca, #6a7bff);
+      color: #fff;
+      font-family: "Poppins", sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Encabezado */
+    .party-header {
+      text-align: center;
+      padding: 120px 20px 80px;
+      position: relative;
+    }
+    .party-header h1 {
+      font-size: 3.8rem;
+      font-weight: 800;
+      animation: pop 1s ease-out;
+      text-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .party-header p {
+      font-size: 1.6rem;
+      opacity: 0.95;
+    }
+
+    /* Globos animados */
+    .balloon {
+      position: absolute;
+      width: 90px;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.85;
+    }
+
+    /* Animaciones */
+    @keyframes pop {
+      0% { transform: scale(.6); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-22px); }
+    }
+
+    .info-section {
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 40px 20px;
+      backdrop-filter: blur(5px);
+      animation: pop 1s ease-out;
+    }
+    footer {
+      padding: 40px 0;
+      font-size: 1.2rem;
+    }
+
+    /* Botón */
+    .btn-white-outline {
+      color: #fff;
+      border: 2px solid rgba(255,255,255,0.7);
+      font-size: 1.1rem;
+      border-radius: 10px;
+    }
+    .btn-white-outline:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <div class="party-header">
+    <img src="img/image.jpg" class="balloon" style="left:10%" alt="">
+    <img src="img/maxresdefault.jpg" class="balloon" style="left:80%" alt="">
+
+    <h1>¡Mateo cumple 3 años!</h1>
+    <p>Ven a celebrar con los Héroes en Pijamas 🦸‍♂️✨</p>
+  </div>
+
+  <div class="container text-center mb-5">
+
+    <!-- Imagen temática -->
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <img src="img/Imagen de WhatsApp 2025-11-28 a las 12.25.27_0084bb05.jpg"
+             class="img-fluid rounded mb-4 shadow-lg"
+             alt="Fiesta PJ Masks">
+      </div>
+    </div>
+
+    <!-- DATOS PRINCIPALES -->
+    <div class="info-section mx-auto" style="max-width: 650px;">
+      <h2 class="mb-4 fw-bold">🎉 Detalles de la fiesta</h2>
+
+      <p><strong>📅 Fecha:</strong> Domingo 30 de Nomviembre 2025</p>
+      <p><strong>🕒 Hora:</strong> 12:00 PM</p>
+      <p><strong>📍 Lugar:</strong> Parque de Residenciales Planes de Bárcenas- Dirección abajo </p>
+
+      <!-- BOTÓN DE GOOGLE MAPS -->
+      <a class="btn btn-white-outline mt-3"
+         href="https://www.google.com/maps/search/?api=1&query=14.5199962,-90.6274612"
+         target="_blank">
+         Abrir en Google Maps
+      </a>
+    </div>
+
+  </div>
+
+  <!-- MAPA EMBED -->
+  <div class="container mb-5">
+    <h2 class="text-center mb-4 fw-bold">🗺️ Cómo llegar</h2>
+
+    <div class="ratio ratio-16x9 mx-auto" style="max-width:900px; border-radius:15px; overflow:hidden;">
+      <iframe
+        src="https://maps.google.com/maps?q=14.5199962,-90.6274612&z=17&output=embed"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <p class="text-center mt-3" style="opacity:0.9;">
+      Coordenadas exactas: <strong>14.5199962, -90.6274612</strong>
+    </p>
+  </div>
+
+  <footer class="text-center">
+    <p>¡Te esperamos para una misión súper divertida con los Héroes en Pijamas! 🎂🚀</p>
+  </footer>
+
+</body>
+</html>
